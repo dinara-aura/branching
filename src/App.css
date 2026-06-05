@@ -1,0 +1,177 @@
+/* Asosiy sozlamalar */
+* {
+  margin: 0;
+  padding: 20;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.sedibar{
+  width: 260px;
+  height: 80vh;
+  border: 1px solid rgb(151, 147, 147);
+  border-radius: none;
+  padding:15px;
+  margin: 0;
+  background-color: #30363d;
+}
+image{
+  width: 190px;
+
+}
+body {
+  background-color: #697991; /* To'q fon */
+  color: #ffffff;
+}
+
+/* Konteynerlar */
+.app-container {
+  min-height: 80vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  gap: 30px;
+  padding: 40px 20px;
+}
+
+/* Sidebar qismi (Chap tomon) */
+.sidebar {
+  flex: 1;
+  
+  background-color: #5b89ca;
+  border-radius: none;
+  padding: 20px;
+  height: fit-content;
+  border: 1px solid #99bce4;
+  text-align: center;
+}
+
+.profile-img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.social-links {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.social-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 10px;
+  font-size: 14px;
+  color: #f6fafa;
+}
+
+.social-item svg {
+  color: #2ea043; /* Yashil ikonka */
+}
+
+/* Asosiy kontent (O'ng tomon) */
+.content {
+  flex: 2.5;
+}
+
+h2, h3 {
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.about-text {
+  color: #8b949e;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.btn-contact {
+  background-color: #3c61da;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.btn-contact:hover {
+  background-color: #2ea043;
+}
+
+/* Skills va Cards qismi */
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin-bottom: 40px;
+}
+
+.skill-card {
+  background-color: #d861d8;
+  border: 1px solid #30363d;
+  padding: 20px;
+  border-radius: 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+  transition: transform 0.2s;
+}
+
+.skill-card:hover {
+  transform: translateY(-5px);
+  border-color: #2ea043;
+}
+
+/* Xizmatlar (Men nimalar qila olaman qismi) */
+.services-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.service-card {
+  background-color: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.service-icon {
+  background-color: #0d1117;
+  padding: 10px;
+  border-radius: 8px;
+  color: #2ea043;
+}
+
+/* Navbar */
+nav {
+  
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #c54ea1;
+}
+
+.nav-links a {
+  color: #5d85b3;
+  text-decoration: none;
+  margin-left: 20px;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #69e780;
+}
