@@ -11,8 +11,7 @@ const FantasyMovies = (e) => {
           <h3>Harry Potter</h3>
           <button onClick={href="https://go.junior-it.uz"} style={{ background: '#6366f1', color: '#fff', border: 'none', padding: '5px 10px', cursor: 'pointer' }}>
             Ko'rish
-          </button>
-          
+          </button>         
         </div>
       </div>
     </div>

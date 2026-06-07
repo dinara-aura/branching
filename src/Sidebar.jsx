@@ -20,5 +20,4 @@ O'quvchi sahifaning tuzilishiga qarab. </p><br/>
   );
 }
 
-
 export default Sidebar;

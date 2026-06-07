@@ -20,8 +20,7 @@ function App() {
           <Route path='/' element={<FantasyMovies/>}/>
           <Route path='/' element={<WarMovies/>}/>
 
-         
-         
+        
         </Route>
       </Routes>
     </BrowserRouter>

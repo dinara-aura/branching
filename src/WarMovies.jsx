@@ -18,5 +18,4 @@ const WarMovies = () => {
   );
 };
 
-
 export default WarMovies;

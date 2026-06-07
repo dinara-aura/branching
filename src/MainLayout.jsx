@@ -9,7 +9,6 @@ const MainLayout = () => {
       <Navbar />
       <main>
      
-     
         <Outlet />
       </main>
       <Footer />
