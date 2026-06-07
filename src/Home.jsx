@@ -8,6 +8,7 @@ const Home = () => {
       
       <Sidebar /> 
 
+
       <section className="content">
         <h2>Men haqimda</h2>
         <p>Men Abdullaxonova Dinora.

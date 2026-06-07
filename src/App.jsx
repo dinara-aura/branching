@@ -21,6 +21,7 @@ function App() {
           <Route path='/' element={<WarMovies/>}/>
 
          
+         
         </Route>
       </Routes>
     </BrowserRouter>
