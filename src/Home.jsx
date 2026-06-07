@@ -7,7 +7,6 @@ const Home = () => {
     <div className="container" style={{ display: 'flex', padding: '20px', gap: '40px' }}>
       
       <Sidebar /> 
-
       <section className="content">
         <h2>Men haqimda</h2>
         <p>Men Abdullaxonova Dinora.
